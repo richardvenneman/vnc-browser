@@ -1,5 +1,5 @@
 # Use a minimal base image
-FROM alpine:edge
+FROM alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83
 
 # Build arguments to set environment variables at build time
 ARG DEF_VNC_SCREEN=0
