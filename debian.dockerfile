@@ -1,5 +1,5 @@
 # Use a minimal base image
-FROM debian:stable-slim
+FROM debian:stable-slim@sha256:09afc6087a444deec19abd798c3329eb75ced50e45e37455e4fe638ef4bc84db
 
 # Build arguments to set environment variables at build time
 ARG DEF_VNC_SCREEN=0
@@ -45,6 +45,7 @@ RUN set -e; \
     openbox \
     xterm \
     nano \
+    fonts-noto-color-emoji \
     chromium && \
     apt autoremove --purge -y && \
     apt clean && \

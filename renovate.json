@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "docker:pinDigests"],
+  "forkProcessing": "enabled",
+  "packageRules": [
+    {
+      "description": "A new base image is committed straight to main, which triggers the build workflow and keeps the weekly schedule alive. No checks run on branches here, so Renovate must not wait for them",
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "automerge": true,
+      "automergeType": "branch",
+      "ignoreTests": true
+    }
+  ]
+}
